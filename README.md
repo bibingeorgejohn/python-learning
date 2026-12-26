@@ -10,6 +10,7 @@ A simple Python GUI application using Tkinter that displays "Hello, World!" mess
 - **Features**: Tkinter GUI, popup message button
 - **Run**: `python hello_world_gui.py`
 - **README**: [hello-world-gui/README.md](hello-world-gui/README.md)
+- **Console Alternative**: A plain Python version that works in any terminal without GUI libraries - [hello-world-gui/hello_world_console.py](hello-world-gui/hello_world_console.py)
 
 ### 2. Number Guessing Game (`number-guessing-game/`)
 A simple Python command-line number guessing game where you try to guess a random number between 1-100 within 10 attempts.
@@ -27,5 +28,9 @@ A simple Python command-line number guessing game where you try to guess a rando
 - Tkinter (for GUI application)
 - Standard library only
 
+## Console Alternative
+A plain Python version that works in any terminal without GUI libraries needed. Uses only `print()` and `input()` - no Tkinter, PyQt, or external dependencies required.
+
 ---
 *Repository contains two independent Python projects for learning and demonstration purposes.*
+
