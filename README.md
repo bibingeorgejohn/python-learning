@@ -1,6 +1,6 @@
 # Multi-Project Repository
 
-This repository contains three Python projects:
+This repository contains four Python projects:
 
 ## Projects
 
@@ -25,6 +25,13 @@ A simple command-line calculator supporting basic arithmetic operations.
 - **Run**: `python3 calculator.py` (from inside the `calculator` directory)
 - **README**: [calculator/README.md](calculator/README.md)
 
+### 4. To-Do List (`todo/`)
+A menu-driven terminal to-do list app with add, show, mark done, and delete functionality, with persistence to JSON.
+
+- **Features**: Menu-driven interface, add/show/mark done/delete tasks, JSON persistence
+- **Run**: `python3 todo.py` (from inside the `todo` directory)
+- **README**: [todo/README.md](todo/README.md)
+
 ## Installation
 1. Clone the repository
 2. Each project has its own virtual environment setup in its README
@@ -37,5 +44,5 @@ A simple command-line calculator supporting basic arithmetic operations.
 A plain Python version that works in any terminal without GUI libraries needed. Uses only `print()` and `input()` - no Tkinter, PyQt, or external dependencies required.
 
 ---
-*Repository contains three independent Python projects for learning and demonstration purposes.*
+*Repository contains four independent Python projects for learning and demonstration purposes.*
 
