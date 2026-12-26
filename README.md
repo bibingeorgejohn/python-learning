@@ -1,6 +1,6 @@
 # Multi-Project Repository
 
-This repository contains two Python projects:
+This repository contains three Python projects:
 
 ## Projects
 
@@ -18,6 +18,13 @@ A simple Python command-line number guessing game where you try to guess a rando
 - **Run**: `python3 number_guessing_game.py`
 - **README**: [number-guessing-game/README.md](number-guessing-game/README.md)
 
+### 3. Calculator (`calculator/`)
+A simple command-line calculator supporting basic arithmetic operations.
+
+- **Features**: Addition, subtraction, multiplication, division, multiple operations per session, input validation, divide-by-zero error handling
+- **Run**: `python3 calculator.py` (from inside the `calculator` directory)
+- **README**: [calculator/README.md](calculator/README.md)
+
 ## Installation
 1. Clone the repository
 2. Each project has its own virtual environment setup in its README
@@ -30,5 +37,5 @@ A simple Python command-line number guessing game where you try to guess a rando
 A plain Python version that works in any terminal without GUI libraries needed. Uses only `print()` and `input()` - no Tkinter, PyQt, or external dependencies required.
 
 ---
-*Repository contains two independent Python projects for learning and demonstration purposes.*
+*Repository contains three independent Python projects for learning and demonstration purposes.*
 
