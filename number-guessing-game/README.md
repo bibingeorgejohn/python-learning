@@ -17,11 +17,3 @@ A simple Python command-line number guessing game.
 ## Installation
 1. Navigate to the project directory
 2. Create and activate a virtual environment:
-   ```bash
-   python3 -m venv venv
-   source venv/bin/activate
-   ```
-3. Run the game:
-   ```bash
-   python3 number_guessing_game.py
-   ```
