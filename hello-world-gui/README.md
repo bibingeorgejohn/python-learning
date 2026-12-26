@@ -9,3 +9,4 @@ A simple Python GUI application using Tkinter.
 ## Installation
 1. Clone the repository
 2. Create a virtual environment:
+
