@@ -101,6 +101,18 @@ class MarkDoneAndDeleteTests(unittest.TestCase):
         self.assertTrue(delete_task(tasks, 1))
         self.assertEqual(tasks, [])
 
+    def test_find_index(self):
+        tasks = [{"text": "A", "done": False}, {"text": "B", "done": False}]
+        self.assertEqual(find_index(tasks, 1), 0)
+        self.assertEqual(find_index(tasks, 2), 1)
+        self.assertIsNone(find_index(tasks, 0))
+        self.assertIsNone(find_index(tasks, 3))
+
+    def test_mark_done_on_empty_list(self):
+        tasks: list = []
+        self.assertEqual(mark_done(tasks, 1), "missing")
+        self.assertEqual(len(tasks), 0)
+
 
 class FormatAndAddTests(unittest.TestCase):
     def test_format_empty(self):

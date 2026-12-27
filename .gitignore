@@ -1,0 +1,5 @@
+# Generated documentation artifacts
+docs/
+
+# Python cache directories
+todo/__pycache__/
